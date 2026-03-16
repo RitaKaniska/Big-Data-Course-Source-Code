@@ -1,0 +1,2208 @@
+{
+    "version": "1.4.0",
+    "project": {
+        "name": "root-test",
+        "directory": "C:\\Users\\Admin\\Documents\\Work\\BigData\\lab2\\lab2",
+        "workspaceDir": "C:\\Users\\Admin\\Documents\\Work\\BigData\\lab2\\lab2",
+        "sources": [
+            "C:\\Users\\Admin\\Documents\\Work\\BigData\\lab2\\lab2\\src\\test\\scala",
+            "C:\\Users\\Admin\\Documents\\Work\\BigData\\lab2\\lab2\\src\\test\\scala-2.13",
+            "C:\\Users\\Admin\\Documents\\Work\\BigData\\lab2\\lab2\\src\\test\\scala-2",
+            "C:\\Users\\Admin\\Documents\\Work\\BigData\\lab2\\lab2\\src\\test\\java",
+            "C:\\Users\\Admin\\Documents\\Work\\BigData\\lab2\\lab2\\target\\scala-2.13\\src_managed\\test"
+        ],
+        "dependencies": [
+            "root"
+        ],
+        "classpath": [
+            "C:\\Users\\Admin\\Documents\\Work\\BigData\\lab2\\lab2\\.bloop\\root\\scala-2.13\\classes",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala-library\\2.13.16\\scala-library-2.13.16.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-common\\3.3.6\\hadoop-common-3.3.6.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-mapreduce-client-core\\3.3.6\\hadoop-mapreduce-client-core-3.3.6.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\thirdparty\\hadoop-shaded-protobuf_3_7\\1.1.1\\hadoop-shaded-protobuf_3_7-1.1.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-annotations\\3.3.6\\hadoop-annotations-3.3.6.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\thirdparty\\hadoop-shaded-guava\\1.1.1\\hadoop-shaded-guava-1.1.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\guava\\guava\\27.0-jre\\guava-27.0-jre.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-cli\\commons-cli\\1.2\\commons-cli-1.2.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-math3\\3.1.1\\commons-math3-3.1.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\httpcomponents\\httpclient\\4.5.13\\httpclient-4.5.13.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-codec\\commons-codec\\1.15\\commons-codec-1.15.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-io\\commons-io\\2.8.0\\commons-io-2.8.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-net\\commons-net\\3.9.0\\commons-net-3.9.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-collections\\commons-collections\\3.2.2\\commons-collections-3.2.2.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\servlet\\javax.servlet-api\\3.1.0\\javax.servlet-api-3.1.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\jakarta\\activation\\jakarta.activation-api\\1.2.1\\jakarta.activation-api-1.2.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-server\\9.4.51.v20230217\\jetty-server-9.4.51.v20230217.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-util\\9.4.51.v20230217\\jetty-util-9.4.51.v20230217.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-servlet\\9.4.51.v20230217\\jetty-servlet-9.4.51.v20230217.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-webapp\\9.4.51.v20230217\\jetty-webapp-9.4.51.v20230217.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\servlet\\jsp\\jsp-api\\2.1\\jsp-api-2.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\jersey-core\\1.19.4\\jersey-core-1.19.4.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\jersey-servlet\\1.19.4\\jersey-servlet-1.19.4.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\github\\pjfanning\\jersey-json\\1.20\\jersey-json-1.20.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\jersey-server\\1.19.4\\jersey-server-1.19.4.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-logging\\commons-logging\\1.2\\commons-logging-1.2.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\ch\\qos\\reload4j\\reload4j\\1.2.22\\reload4j-1.2.22.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-beanutils\\commons-beanutils\\1.9.4\\commons-beanutils-1.9.4.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-configuration2\\2.8.0\\commons-configuration2-2.8.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-lang3\\3.12.0\\commons-lang3-3.12.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-text\\1.10.0\\commons-text-1.10.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\slf4j\\slf4j-api\\1.7.36\\slf4j-api-1.7.36.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\slf4j\\slf4j-reload4j\\1.7.36\\slf4j-reload4j-1.7.36.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\avro\\avro\\1.7.7\\avro-1.7.7.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\re2j\\re2j\\1.1\\re2j-1.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\protobuf\\protobuf-java\\2.5.0\\protobuf-java-2.5.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\code\\gson\\gson\\2.9.0\\gson-2.9.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-auth\\3.3.6\\hadoop-auth-3.3.6.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\jcraft\\jsch\\0.1.55\\jsch-0.1.55.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\curator\\curator-client\\5.2.0\\curator-client-5.2.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\curator\\curator-recipes\\5.2.0\\curator-recipes-5.2.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\code\\findbugs\\jsr305\\3.0.2\\jsr305-3.0.2.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\zookeeper\\zookeeper\\3.6.3\\zookeeper-3.6.3.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\io\\dropwizard\\metrics\\metrics-core\\3.2.4\\metrics-core-3.2.4.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-compress\\1.21\\commons-compress-1.21.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-core\\1.0.1\\kerb-core-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\core\\jackson-databind\\2.12.7.1\\jackson-databind-2.12.7.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\woodstox\\stax2-api\\4.2.1\\stax2-api-4.2.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\woodstox\\woodstox-core\\5.4.0\\woodstox-core-5.4.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\dnsjava\\dnsjava\\2.1.7\\dnsjava-2.1.7.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\xerial\\snappy\\snappy-java\\1.1.8.2\\snappy-java-1.1.8.2.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-yarn-client\\3.3.6\\hadoop-yarn-client-3.3.6.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-yarn-common\\3.3.6\\hadoop-yarn-common-3.3.6.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-hdfs-client\\3.3.6\\hadoop-hdfs-client-3.3.6.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\inject\\extensions\\guice-servlet\\4.0\\guice-servlet-4.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\io\\netty\\netty\\3.10.6.Final\\netty-3.10.6.Final.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\guava\\failureaccess\\1.0\\failureaccess-1.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\guava\\listenablefuture\\9999.0-empty-to-avoid-conflict-with-guava\\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\checkerframework\\checker-qual\\2.5.2\\checker-qual-2.5.2.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\j2objc\\j2objc-annotations\\1.1\\j2objc-annotations-1.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\mojo\\animal-sniffer-annotations\\1.17\\animal-sniffer-annotations-1.17.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\httpcomponents\\httpcore\\4.4.13\\httpcore-4.4.13.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-http\\9.4.51.v20230217\\jetty-http-9.4.51.v20230217.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-io\\9.4.51.v20230217\\jetty-io-9.4.51.v20230217.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-security\\9.4.51.v20230217\\jetty-security-9.4.51.v20230217.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-util-ajax\\9.4.51.v20230217\\jetty-util-ajax-9.4.51.v20230217.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-xml\\9.4.51.v20230217\\jetty-xml-9.4.51.v20230217.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\ws\\rs\\jsr311-api\\1.1.1\\jsr311-api-1.1.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\jettison\\jettison\\1.1\\jettison-1.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\xml\\bind\\jaxb-impl\\2.2.3-1\\jaxb-impl-2.2.3-1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\jackson\\jackson-core-asl\\1.9.13\\jackson-core-asl-1.9.13.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\jackson\\jackson-mapper-asl\\1.9.13\\jackson-mapper-asl-1.9.13.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\thoughtworks\\paranamer\\paranamer\\2.3\\paranamer-2.3.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\nimbusds\\nimbus-jose-jwt\\9.8.1\\nimbus-jose-jwt-9.8.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\curator\\curator-framework\\5.2.0\\curator-framework-5.2.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-simplekdc\\1.0.1\\kerb-simplekdc-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\zookeeper\\zookeeper-jute\\3.6.3\\zookeeper-jute-3.6.3.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\yetus\\audience-annotations\\0.5.0\\audience-annotations-0.5.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-pkix\\1.0.1\\kerby-pkix-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\core\\jackson-annotations\\2.12.7\\jackson-annotations-2.12.7.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\core\\jackson-core\\2.12.7\\jackson-core-2.12.7.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\websocket\\websocket-client\\9.4.51.v20230217\\websocket-client-9.4.51.v20230217.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-yarn-api\\3.3.6\\hadoop-yarn-api-3.3.6.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\jline\\jline\\3.9.0\\jline-3.9.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\xml\\bind\\jaxb-api\\2.2.11\\jaxb-api-2.2.11.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\jersey-client\\1.19.4\\jersey-client-1.19.4.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\inject\\guice\\4.0\\guice-4.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\contribs\\jersey-guice\\1.19.4\\jersey-guice-1.19.4.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\module\\jackson-module-jaxb-annotations\\2.12.7\\jackson-module-jaxb-annotations-2.12.7.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\jaxrs\\jackson-jaxrs-json-provider\\2.12.7\\jackson-jaxrs-json-provider-2.12.7.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\squareup\\okhttp3\\okhttp\\4.9.3\\okhttp-4.9.3.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\jetbrains\\kotlin\\kotlin-stdlib\\1.4.10\\kotlin-stdlib-1.4.10.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\jetbrains\\kotlin\\kotlin-stdlib-common\\1.4.10\\kotlin-stdlib-common-1.4.10.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\github\\stephenc\\jcip\\jcip-annotations\\1.0-1\\jcip-annotations-1.0-1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-client\\1.0.1\\kerb-client-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-admin\\1.0.1\\kerb-admin-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-asn1\\1.0.1\\kerby-asn1-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-util\\1.0.1\\kerby-util-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-client\\9.4.51.v20230217\\jetty-client-9.4.51.v20230217.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\websocket\\websocket-common\\9.4.51.v20230217\\websocket-common-9.4.51.v20230217.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\inject\\javax.inject\\1\\javax.inject-1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\aopalliance\\aopalliance\\1.0\\aopalliance-1.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\jakarta\\xml\\bind\\jakarta.xml.bind-api\\2.3.2\\jakarta.xml.bind-api-2.3.2.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\jaxrs\\jackson-jaxrs-base\\2.12.7\\jackson-jaxrs-base-2.12.7.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\squareup\\okio\\okio\\2.8.0\\okio-2.8.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-config\\1.0.1\\kerby-config-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-common\\1.0.1\\kerb-common-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-util\\1.0.1\\kerb-util-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\token-provider\\1.0.1\\token-provider-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-server\\1.0.1\\kerb-server-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-xdr\\1.0.1\\kerby-xdr-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\websocket\\websocket-api\\9.4.51.v20230217\\websocket-api-9.4.51.v20230217.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\errorprone\\error_prone_annotations\\2.2.0\\error_prone_annotations-2.2.0.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-crypto\\1.0.1\\kerb-crypto-1.0.1.jar",
+            "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-identity\\1.0.1\\kerb-identity-1.0.1.jar"
+        ],
+        "out": "C:\\Users\\Admin\\Documents\\Work\\BigData\\lab2\\lab2\\.bloop\\root",
+        "classesDir": "C:\\Users\\Admin\\Documents\\Work\\BigData\\lab2\\lab2\\.bloop\\root\\scala-2.13\\test-classes",
+        "resources": [
+            "C:\\Users\\Admin\\Documents\\Work\\BigData\\lab2\\lab2\\src\\test\\resources",
+            "C:\\Users\\Admin\\Documents\\Work\\BigData\\lab2\\lab2\\target\\scala-2.13\\resource_managed\\test"
+        ],
+        "scala": {
+            "organization": "org.scala-lang",
+            "name": "scala-compiler",
+            "version": "2.13.16",
+            "options": [
+                
+            ],
+            "jars": [
+                "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala-library\\2.13.16\\scala-library-2.13.16.jar",
+                "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala-compiler\\2.13.16\\scala-compiler-2.13.16.jar",
+                "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala-reflect\\2.13.16\\scala-reflect-2.13.16.jar",
+                "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\io\\github\\java-diff-utils\\java-diff-utils\\4.15\\java-diff-utils-4.15.jar",
+                "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\jline\\jline\\3.27.1\\jline-3.27.1-jdk8.jar"
+            ],
+            "setup": {
+                "order": "mixed",
+                "addLibraryToBootClasspath": false,
+                "addCompilerToClasspath": false,
+                "addExtraJarsToClasspath": false,
+                "manageBootClasspath": false,
+                "filterLibraryFromClasspath": false
+            },
+            "bridgeJars": [
+                "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala2-sbt-bridge\\2.13.16\\scala2-sbt-bridge-2.13.16.jar"
+            ]
+        },
+        "java": {
+            "options": [
+                
+            ]
+        },
+        "test": {
+            "frameworks": [
+                {
+                    "names": [
+                        "org.scalacheck.ScalaCheckFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.specs2.runner.Specs2Framework",
+                        "org.specs2.runner.SpecsFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.specs.runner.SpecsFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "org.scalatest.tools.Framework",
+                        "org.scalatest.tools.ScalaTestFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "com.novocode.junit.JUnitFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "munit.Framework"
+                    ]
+                },
+                {
+                    "names": [
+                        "zio.test.sbt.ZTestFramework"
+                    ]
+                },
+                {
+                    "names": [
+                        "weaver.framework.CatsEffect"
+                    ]
+                },
+                {
+                    "names": [
+                        "hedgehog.sbt.Framework"
+                    ]
+                }
+            ],
+            "options": {
+                "excludes": [
+                    
+                ],
+                "arguments": [
+                    
+                ]
+            }
+        },
+        "platform": {
+            "name": "jvm",
+            "config": {
+                "home": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\cache\\arc\\https\\github.com\\adoptium\\temurin17-binaries\\releases\\download\\jdk-17.0.17%252B10\\OpenJDK17U-jdk_x64_windows_hotspot_17.0.17_10.zip\\jdk-17.0.17+10",
+                "options": [
+                    "-Duser.dir=C:\\Users\\Admin\\Documents\\Work\\BigData\\lab2\\lab2"
+                ]
+            },
+            "mainClass": [
+                
+            ]
+        },
+        "resolution": {
+            "modules": [
+                {
+                    "organization": "org.scala-lang",
+                    "name": "scala-library",
+                    "version": "2.13.16",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "scala-library",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala-library\\2.13.16\\scala-library-2.13.16.jar"
+                        },
+                        {
+                            "name": "scala-library",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala-library\\2.13.16\\scala-library-2.13.16-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.hadoop",
+                    "name": "hadoop-common",
+                    "version": "3.3.6",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "hadoop-common",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-common\\3.3.6\\hadoop-common-3.3.6.jar"
+                        },
+                        {
+                            "name": "hadoop-common",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-common\\3.3.6\\hadoop-common-3.3.6-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.hadoop",
+                    "name": "hadoop-mapreduce-client-core",
+                    "version": "3.3.6",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "hadoop-mapreduce-client-core",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-mapreduce-client-core\\3.3.6\\hadoop-mapreduce-client-core-3.3.6.jar"
+                        },
+                        {
+                            "name": "hadoop-mapreduce-client-core",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-mapreduce-client-core\\3.3.6\\hadoop-mapreduce-client-core-3.3.6-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.hadoop.thirdparty",
+                    "name": "hadoop-shaded-protobuf_3_7",
+                    "version": "1.1.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "hadoop-shaded-protobuf_3_7",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\thirdparty\\hadoop-shaded-protobuf_3_7\\1.1.1\\hadoop-shaded-protobuf_3_7-1.1.1.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.hadoop",
+                    "name": "hadoop-annotations",
+                    "version": "3.3.6",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "hadoop-annotations",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-annotations\\3.3.6\\hadoop-annotations-3.3.6.jar"
+                        },
+                        {
+                            "name": "hadoop-annotations",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-annotations\\3.3.6\\hadoop-annotations-3.3.6-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.hadoop.thirdparty",
+                    "name": "hadoop-shaded-guava",
+                    "version": "1.1.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "hadoop-shaded-guava",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\thirdparty\\hadoop-shaded-guava\\1.1.1\\hadoop-shaded-guava-1.1.1.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.guava",
+                    "name": "guava",
+                    "version": "27.0-jre",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "guava",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\guava\\guava\\27.0-jre\\guava-27.0-jre.jar"
+                        },
+                        {
+                            "name": "guava",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\guava\\guava\\27.0-jre\\guava-27.0-jre-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-cli",
+                    "name": "commons-cli",
+                    "version": "1.2",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "commons-cli",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-cli\\commons-cli\\1.2\\commons-cli-1.2.jar"
+                        },
+                        {
+                            "name": "commons-cli",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-cli\\commons-cli\\1.2\\commons-cli-1.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-math3",
+                    "version": "3.1.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "commons-math3",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-math3\\3.1.1\\commons-math3-3.1.1.jar"
+                        },
+                        {
+                            "name": "commons-math3",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-math3\\3.1.1\\commons-math3-3.1.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.httpcomponents",
+                    "name": "httpclient",
+                    "version": "4.5.13",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "httpclient",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\httpcomponents\\httpclient\\4.5.13\\httpclient-4.5.13.jar"
+                        },
+                        {
+                            "name": "httpclient",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\httpcomponents\\httpclient\\4.5.13\\httpclient-4.5.13-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-codec",
+                    "name": "commons-codec",
+                    "version": "1.15",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "commons-codec",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-codec\\commons-codec\\1.15\\commons-codec-1.15.jar"
+                        },
+                        {
+                            "name": "commons-codec",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-codec\\commons-codec\\1.15\\commons-codec-1.15-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-io",
+                    "name": "commons-io",
+                    "version": "2.8.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "commons-io",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-io\\commons-io\\2.8.0\\commons-io-2.8.0.jar"
+                        },
+                        {
+                            "name": "commons-io",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-io\\commons-io\\2.8.0\\commons-io-2.8.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-net",
+                    "name": "commons-net",
+                    "version": "3.9.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "commons-net",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-net\\commons-net\\3.9.0\\commons-net-3.9.0.jar"
+                        },
+                        {
+                            "name": "commons-net",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-net\\commons-net\\3.9.0\\commons-net-3.9.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-collections",
+                    "name": "commons-collections",
+                    "version": "3.2.2",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "commons-collections",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-collections\\commons-collections\\3.2.2\\commons-collections-3.2.2.jar"
+                        },
+                        {
+                            "name": "commons-collections",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-collections\\commons-collections\\3.2.2\\commons-collections-3.2.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "javax.servlet",
+                    "name": "javax.servlet-api",
+                    "version": "3.1.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "javax.servlet-api",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\servlet\\javax.servlet-api\\3.1.0\\javax.servlet-api-3.1.0.jar"
+                        },
+                        {
+                            "name": "javax.servlet-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\servlet\\javax.servlet-api\\3.1.0\\javax.servlet-api-3.1.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "jakarta.activation",
+                    "name": "jakarta.activation-api",
+                    "version": "1.2.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jakarta.activation-api",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\jakarta\\activation\\jakarta.activation-api\\1.2.1\\jakarta.activation-api-1.2.1.jar"
+                        },
+                        {
+                            "name": "jakarta.activation-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\jakarta\\activation\\jakarta.activation-api\\1.2.1\\jakarta.activation-api-1.2.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.eclipse.jetty",
+                    "name": "jetty-server",
+                    "version": "9.4.51.v20230217",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jetty-server",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-server\\9.4.51.v20230217\\jetty-server-9.4.51.v20230217.jar"
+                        },
+                        {
+                            "name": "jetty-server",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-server\\9.4.51.v20230217\\jetty-server-9.4.51.v20230217-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.eclipse.jetty",
+                    "name": "jetty-util",
+                    "version": "9.4.51.v20230217",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jetty-util",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-util\\9.4.51.v20230217\\jetty-util-9.4.51.v20230217.jar"
+                        },
+                        {
+                            "name": "jetty-util",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-util\\9.4.51.v20230217\\jetty-util-9.4.51.v20230217-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.eclipse.jetty",
+                    "name": "jetty-servlet",
+                    "version": "9.4.51.v20230217",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jetty-servlet",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-servlet\\9.4.51.v20230217\\jetty-servlet-9.4.51.v20230217.jar"
+                        },
+                        {
+                            "name": "jetty-servlet",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-servlet\\9.4.51.v20230217\\jetty-servlet-9.4.51.v20230217-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.eclipse.jetty",
+                    "name": "jetty-webapp",
+                    "version": "9.4.51.v20230217",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jetty-webapp",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-webapp\\9.4.51.v20230217\\jetty-webapp-9.4.51.v20230217.jar"
+                        },
+                        {
+                            "name": "jetty-webapp",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-webapp\\9.4.51.v20230217\\jetty-webapp-9.4.51.v20230217-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "javax.servlet.jsp",
+                    "name": "jsp-api",
+                    "version": "2.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jsp-api",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\servlet\\jsp\\jsp-api\\2.1\\jsp-api-2.1.jar"
+                        },
+                        {
+                            "name": "jsp-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\servlet\\jsp\\jsp-api\\2.1\\jsp-api-2.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.sun.jersey",
+                    "name": "jersey-core",
+                    "version": "1.19.4",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jersey-core",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\jersey-core\\1.19.4\\jersey-core-1.19.4.jar"
+                        },
+                        {
+                            "name": "jersey-core",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\jersey-core\\1.19.4\\jersey-core-1.19.4-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.sun.jersey",
+                    "name": "jersey-servlet",
+                    "version": "1.19.4",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jersey-servlet",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\jersey-servlet\\1.19.4\\jersey-servlet-1.19.4.jar"
+                        },
+                        {
+                            "name": "jersey-servlet",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\jersey-servlet\\1.19.4\\jersey-servlet-1.19.4-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.github.pjfanning",
+                    "name": "jersey-json",
+                    "version": "1.20",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jersey-json",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\github\\pjfanning\\jersey-json\\1.20\\jersey-json-1.20.jar"
+                        },
+                        {
+                            "name": "jersey-json",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\github\\pjfanning\\jersey-json\\1.20\\jersey-json-1.20-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.sun.jersey",
+                    "name": "jersey-server",
+                    "version": "1.19.4",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jersey-server",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\jersey-server\\1.19.4\\jersey-server-1.19.4.jar"
+                        },
+                        {
+                            "name": "jersey-server",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\jersey-server\\1.19.4\\jersey-server-1.19.4-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-logging",
+                    "name": "commons-logging",
+                    "version": "1.2",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "commons-logging",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-logging\\commons-logging\\1.2\\commons-logging-1.2.jar"
+                        },
+                        {
+                            "name": "commons-logging",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-logging\\commons-logging\\1.2\\commons-logging-1.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "ch.qos.reload4j",
+                    "name": "reload4j",
+                    "version": "1.2.22",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "reload4j",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\ch\\qos\\reload4j\\reload4j\\1.2.22\\reload4j-1.2.22.jar"
+                        },
+                        {
+                            "name": "reload4j",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\ch\\qos\\reload4j\\reload4j\\1.2.22\\reload4j-1.2.22-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "commons-beanutils",
+                    "name": "commons-beanutils",
+                    "version": "1.9.4",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "commons-beanutils",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-beanutils\\commons-beanutils\\1.9.4\\commons-beanutils-1.9.4.jar"
+                        },
+                        {
+                            "name": "commons-beanutils",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\commons-beanutils\\commons-beanutils\\1.9.4\\commons-beanutils-1.9.4-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-configuration2",
+                    "version": "2.8.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "commons-configuration2",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-configuration2\\2.8.0\\commons-configuration2-2.8.0.jar"
+                        },
+                        {
+                            "name": "commons-configuration2",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-configuration2\\2.8.0\\commons-configuration2-2.8.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-lang3",
+                    "version": "3.12.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "commons-lang3",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-lang3\\3.12.0\\commons-lang3-3.12.0.jar"
+                        },
+                        {
+                            "name": "commons-lang3",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-lang3\\3.12.0\\commons-lang3-3.12.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-text",
+                    "version": "1.10.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "commons-text",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-text\\1.10.0\\commons-text-1.10.0.jar"
+                        },
+                        {
+                            "name": "commons-text",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-text\\1.10.0\\commons-text-1.10.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.slf4j",
+                    "name": "slf4j-api",
+                    "version": "1.7.36",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "slf4j-api",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\slf4j\\slf4j-api\\1.7.36\\slf4j-api-1.7.36.jar"
+                        },
+                        {
+                            "name": "slf4j-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\slf4j\\slf4j-api\\1.7.36\\slf4j-api-1.7.36-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.slf4j",
+                    "name": "slf4j-reload4j",
+                    "version": "1.7.36",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "slf4j-reload4j",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\slf4j\\slf4j-reload4j\\1.7.36\\slf4j-reload4j-1.7.36.jar"
+                        },
+                        {
+                            "name": "slf4j-reload4j",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\slf4j\\slf4j-reload4j\\1.7.36\\slf4j-reload4j-1.7.36-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.avro",
+                    "name": "avro",
+                    "version": "1.7.7",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "avro",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\avro\\avro\\1.7.7\\avro-1.7.7.jar"
+                        },
+                        {
+                            "name": "avro",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\avro\\avro\\1.7.7\\avro-1.7.7-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.re2j",
+                    "name": "re2j",
+                    "version": "1.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "re2j",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\re2j\\re2j\\1.1\\re2j-1.1.jar"
+                        },
+                        {
+                            "name": "re2j",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\re2j\\re2j\\1.1\\re2j-1.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.protobuf",
+                    "name": "protobuf-java",
+                    "version": "2.5.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "protobuf-java",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\protobuf\\protobuf-java\\2.5.0\\protobuf-java-2.5.0.jar"
+                        },
+                        {
+                            "name": "protobuf-java",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\protobuf\\protobuf-java\\2.5.0\\protobuf-java-2.5.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.code.gson",
+                    "name": "gson",
+                    "version": "2.9.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "gson",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\code\\gson\\gson\\2.9.0\\gson-2.9.0.jar"
+                        },
+                        {
+                            "name": "gson",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\code\\gson\\gson\\2.9.0\\gson-2.9.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.hadoop",
+                    "name": "hadoop-auth",
+                    "version": "3.3.6",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "hadoop-auth",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-auth\\3.3.6\\hadoop-auth-3.3.6.jar"
+                        },
+                        {
+                            "name": "hadoop-auth",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-auth\\3.3.6\\hadoop-auth-3.3.6-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.jcraft",
+                    "name": "jsch",
+                    "version": "0.1.55",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jsch",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\jcraft\\jsch\\0.1.55\\jsch-0.1.55.jar"
+                        },
+                        {
+                            "name": "jsch",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\jcraft\\jsch\\0.1.55\\jsch-0.1.55-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.curator",
+                    "name": "curator-client",
+                    "version": "5.2.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "curator-client",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\curator\\curator-client\\5.2.0\\curator-client-5.2.0.jar"
+                        },
+                        {
+                            "name": "curator-client",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\curator\\curator-client\\5.2.0\\curator-client-5.2.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.curator",
+                    "name": "curator-recipes",
+                    "version": "5.2.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "curator-recipes",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\curator\\curator-recipes\\5.2.0\\curator-recipes-5.2.0.jar"
+                        },
+                        {
+                            "name": "curator-recipes",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\curator\\curator-recipes\\5.2.0\\curator-recipes-5.2.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.code.findbugs",
+                    "name": "jsr305",
+                    "version": "3.0.2",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jsr305",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\code\\findbugs\\jsr305\\3.0.2\\jsr305-3.0.2.jar"
+                        },
+                        {
+                            "name": "jsr305",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\code\\findbugs\\jsr305\\3.0.2\\jsr305-3.0.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.zookeeper",
+                    "name": "zookeeper",
+                    "version": "3.6.3",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "zookeeper",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\zookeeper\\zookeeper\\3.6.3\\zookeeper-3.6.3.jar"
+                        },
+                        {
+                            "name": "zookeeper",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\zookeeper\\zookeeper\\3.6.3\\zookeeper-3.6.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.dropwizard.metrics",
+                    "name": "metrics-core",
+                    "version": "3.2.4",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "metrics-core",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\io\\dropwizard\\metrics\\metrics-core\\3.2.4\\metrics-core-3.2.4.jar"
+                        },
+                        {
+                            "name": "metrics-core",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\io\\dropwizard\\metrics\\metrics-core\\3.2.4\\metrics-core-3.2.4-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.commons",
+                    "name": "commons-compress",
+                    "version": "1.21",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "commons-compress",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-compress\\1.21\\commons-compress-1.21.jar"
+                        },
+                        {
+                            "name": "commons-compress",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\commons\\commons-compress\\1.21\\commons-compress-1.21-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerb-core",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerb-core",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-core\\1.0.1\\kerb-core-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerb-core",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-core\\1.0.1\\kerb-core-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.fasterxml.jackson.core",
+                    "name": "jackson-databind",
+                    "version": "2.12.7.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jackson-databind",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\core\\jackson-databind\\2.12.7.1\\jackson-databind-2.12.7.1.jar"
+                        },
+                        {
+                            "name": "jackson-databind",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\core\\jackson-databind\\2.12.7.1\\jackson-databind-2.12.7.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.codehaus.woodstox",
+                    "name": "stax2-api",
+                    "version": "4.2.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "stax2-api",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\woodstox\\stax2-api\\4.2.1\\stax2-api-4.2.1.jar"
+                        },
+                        {
+                            "name": "stax2-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\woodstox\\stax2-api\\4.2.1\\stax2-api-4.2.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.fasterxml.woodstox",
+                    "name": "woodstox-core",
+                    "version": "5.4.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "woodstox-core",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\woodstox\\woodstox-core\\5.4.0\\woodstox-core-5.4.0.jar"
+                        },
+                        {
+                            "name": "woodstox-core",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\woodstox\\woodstox-core\\5.4.0\\woodstox-core-5.4.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "dnsjava",
+                    "name": "dnsjava",
+                    "version": "2.1.7",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "dnsjava",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\dnsjava\\dnsjava\\2.1.7\\dnsjava-2.1.7.jar"
+                        },
+                        {
+                            "name": "dnsjava",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\dnsjava\\dnsjava\\2.1.7\\dnsjava-2.1.7-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.xerial.snappy",
+                    "name": "snappy-java",
+                    "version": "1.1.8.2",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "snappy-java",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\xerial\\snappy\\snappy-java\\1.1.8.2\\snappy-java-1.1.8.2.jar"
+                        },
+                        {
+                            "name": "snappy-java",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\xerial\\snappy\\snappy-java\\1.1.8.2\\snappy-java-1.1.8.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.hadoop",
+                    "name": "hadoop-yarn-client",
+                    "version": "3.3.6",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "hadoop-yarn-client",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-yarn-client\\3.3.6\\hadoop-yarn-client-3.3.6.jar"
+                        },
+                        {
+                            "name": "hadoop-yarn-client",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-yarn-client\\3.3.6\\hadoop-yarn-client-3.3.6-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.hadoop",
+                    "name": "hadoop-yarn-common",
+                    "version": "3.3.6",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "hadoop-yarn-common",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-yarn-common\\3.3.6\\hadoop-yarn-common-3.3.6.jar"
+                        },
+                        {
+                            "name": "hadoop-yarn-common",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-yarn-common\\3.3.6\\hadoop-yarn-common-3.3.6-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.hadoop",
+                    "name": "hadoop-hdfs-client",
+                    "version": "3.3.6",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "hadoop-hdfs-client",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-hdfs-client\\3.3.6\\hadoop-hdfs-client-3.3.6.jar"
+                        },
+                        {
+                            "name": "hadoop-hdfs-client",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-hdfs-client\\3.3.6\\hadoop-hdfs-client-3.3.6-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.inject.extensions",
+                    "name": "guice-servlet",
+                    "version": "4.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "guice-servlet",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\inject\\extensions\\guice-servlet\\4.0\\guice-servlet-4.0.jar"
+                        },
+                        {
+                            "name": "guice-servlet",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\inject\\extensions\\guice-servlet\\4.0\\guice-servlet-4.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "io.netty",
+                    "name": "netty",
+                    "version": "3.10.6.Final",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "netty",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\io\\netty\\netty\\3.10.6.Final\\netty-3.10.6.Final.jar"
+                        },
+                        {
+                            "name": "netty",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\io\\netty\\netty\\3.10.6.Final\\netty-3.10.6.Final-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.guava",
+                    "name": "failureaccess",
+                    "version": "1.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "failureaccess",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\guava\\failureaccess\\1.0\\failureaccess-1.0.jar"
+                        },
+                        {
+                            "name": "failureaccess",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\guava\\failureaccess\\1.0\\failureaccess-1.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.guava",
+                    "name": "listenablefuture",
+                    "version": "9999.0-empty-to-avoid-conflict-with-guava",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "listenablefuture",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\guava\\listenablefuture\\9999.0-empty-to-avoid-conflict-with-guava\\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.checkerframework",
+                    "name": "checker-qual",
+                    "version": "2.5.2",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "checker-qual",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\checkerframework\\checker-qual\\2.5.2\\checker-qual-2.5.2.jar"
+                        },
+                        {
+                            "name": "checker-qual",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\checkerframework\\checker-qual\\2.5.2\\checker-qual-2.5.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.j2objc",
+                    "name": "j2objc-annotations",
+                    "version": "1.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "j2objc-annotations",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\j2objc\\j2objc-annotations\\1.1\\j2objc-annotations-1.1.jar"
+                        },
+                        {
+                            "name": "j2objc-annotations",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\j2objc\\j2objc-annotations\\1.1\\j2objc-annotations-1.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.codehaus.mojo",
+                    "name": "animal-sniffer-annotations",
+                    "version": "1.17",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "animal-sniffer-annotations",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\mojo\\animal-sniffer-annotations\\1.17\\animal-sniffer-annotations-1.17.jar"
+                        },
+                        {
+                            "name": "animal-sniffer-annotations",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\mojo\\animal-sniffer-annotations\\1.17\\animal-sniffer-annotations-1.17-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.httpcomponents",
+                    "name": "httpcore",
+                    "version": "4.4.13",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "httpcore",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\httpcomponents\\httpcore\\4.4.13\\httpcore-4.4.13.jar"
+                        },
+                        {
+                            "name": "httpcore",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\httpcomponents\\httpcore\\4.4.13\\httpcore-4.4.13-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.eclipse.jetty",
+                    "name": "jetty-http",
+                    "version": "9.4.51.v20230217",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jetty-http",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-http\\9.4.51.v20230217\\jetty-http-9.4.51.v20230217.jar"
+                        },
+                        {
+                            "name": "jetty-http",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-http\\9.4.51.v20230217\\jetty-http-9.4.51.v20230217-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.eclipse.jetty",
+                    "name": "jetty-io",
+                    "version": "9.4.51.v20230217",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jetty-io",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-io\\9.4.51.v20230217\\jetty-io-9.4.51.v20230217.jar"
+                        },
+                        {
+                            "name": "jetty-io",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-io\\9.4.51.v20230217\\jetty-io-9.4.51.v20230217-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.eclipse.jetty",
+                    "name": "jetty-security",
+                    "version": "9.4.51.v20230217",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jetty-security",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-security\\9.4.51.v20230217\\jetty-security-9.4.51.v20230217.jar"
+                        },
+                        {
+                            "name": "jetty-security",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-security\\9.4.51.v20230217\\jetty-security-9.4.51.v20230217-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.eclipse.jetty",
+                    "name": "jetty-util-ajax",
+                    "version": "9.4.51.v20230217",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jetty-util-ajax",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-util-ajax\\9.4.51.v20230217\\jetty-util-ajax-9.4.51.v20230217.jar"
+                        },
+                        {
+                            "name": "jetty-util-ajax",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-util-ajax\\9.4.51.v20230217\\jetty-util-ajax-9.4.51.v20230217-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.eclipse.jetty",
+                    "name": "jetty-xml",
+                    "version": "9.4.51.v20230217",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jetty-xml",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-xml\\9.4.51.v20230217\\jetty-xml-9.4.51.v20230217.jar"
+                        },
+                        {
+                            "name": "jetty-xml",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-xml\\9.4.51.v20230217\\jetty-xml-9.4.51.v20230217-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "javax.ws.rs",
+                    "name": "jsr311-api",
+                    "version": "1.1.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jsr311-api",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\ws\\rs\\jsr311-api\\1.1.1\\jsr311-api-1.1.1.jar"
+                        },
+                        {
+                            "name": "jsr311-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\ws\\rs\\jsr311-api\\1.1.1\\jsr311-api-1.1.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.codehaus.jettison",
+                    "name": "jettison",
+                    "version": "1.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jettison",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\jettison\\jettison\\1.1\\jettison-1.1.jar"
+                        },
+                        {
+                            "name": "jettison",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\jettison\\jettison\\1.1\\jettison-1.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.sun.xml.bind",
+                    "name": "jaxb-impl",
+                    "version": "2.2.3-1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jaxb-impl",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\xml\\bind\\jaxb-impl\\2.2.3-1\\jaxb-impl-2.2.3-1.jar"
+                        },
+                        {
+                            "name": "jaxb-impl",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\xml\\bind\\jaxb-impl\\2.2.3-1\\jaxb-impl-2.2.3-1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.codehaus.jackson",
+                    "name": "jackson-core-asl",
+                    "version": "1.9.13",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jackson-core-asl",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\jackson\\jackson-core-asl\\1.9.13\\jackson-core-asl-1.9.13.jar"
+                        },
+                        {
+                            "name": "jackson-core-asl",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\jackson\\jackson-core-asl\\1.9.13\\jackson-core-asl-1.9.13-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.codehaus.jackson",
+                    "name": "jackson-mapper-asl",
+                    "version": "1.9.13",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jackson-mapper-asl",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\jackson\\jackson-mapper-asl\\1.9.13\\jackson-mapper-asl-1.9.13.jar"
+                        },
+                        {
+                            "name": "jackson-mapper-asl",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\codehaus\\jackson\\jackson-mapper-asl\\1.9.13\\jackson-mapper-asl-1.9.13-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.thoughtworks.paranamer",
+                    "name": "paranamer",
+                    "version": "2.3",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "paranamer",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\thoughtworks\\paranamer\\paranamer\\2.3\\paranamer-2.3.jar"
+                        },
+                        {
+                            "name": "paranamer",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\thoughtworks\\paranamer\\paranamer\\2.3\\paranamer-2.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.nimbusds",
+                    "name": "nimbus-jose-jwt",
+                    "version": "9.8.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "nimbus-jose-jwt",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\nimbusds\\nimbus-jose-jwt\\9.8.1\\nimbus-jose-jwt-9.8.1.jar"
+                        },
+                        {
+                            "name": "nimbus-jose-jwt",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\nimbusds\\nimbus-jose-jwt\\9.8.1\\nimbus-jose-jwt-9.8.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.curator",
+                    "name": "curator-framework",
+                    "version": "5.2.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "curator-framework",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\curator\\curator-framework\\5.2.0\\curator-framework-5.2.0.jar"
+                        },
+                        {
+                            "name": "curator-framework",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\curator\\curator-framework\\5.2.0\\curator-framework-5.2.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerb-simplekdc",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerb-simplekdc",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-simplekdc\\1.0.1\\kerb-simplekdc-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerb-simplekdc",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-simplekdc\\1.0.1\\kerb-simplekdc-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.zookeeper",
+                    "name": "zookeeper-jute",
+                    "version": "3.6.3",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "zookeeper-jute",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\zookeeper\\zookeeper-jute\\3.6.3\\zookeeper-jute-3.6.3.jar"
+                        },
+                        {
+                            "name": "zookeeper-jute",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\zookeeper\\zookeeper-jute\\3.6.3\\zookeeper-jute-3.6.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.yetus",
+                    "name": "audience-annotations",
+                    "version": "0.5.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "audience-annotations",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\yetus\\audience-annotations\\0.5.0\\audience-annotations-0.5.0.jar"
+                        },
+                        {
+                            "name": "audience-annotations",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\yetus\\audience-annotations\\0.5.0\\audience-annotations-0.5.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerby-pkix",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerby-pkix",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-pkix\\1.0.1\\kerby-pkix-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerby-pkix",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-pkix\\1.0.1\\kerby-pkix-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.fasterxml.jackson.core",
+                    "name": "jackson-annotations",
+                    "version": "2.12.7",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jackson-annotations",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\core\\jackson-annotations\\2.12.7\\jackson-annotations-2.12.7.jar"
+                        },
+                        {
+                            "name": "jackson-annotations",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\core\\jackson-annotations\\2.12.7\\jackson-annotations-2.12.7-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.fasterxml.jackson.core",
+                    "name": "jackson-core",
+                    "version": "2.12.7",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jackson-core",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\core\\jackson-core\\2.12.7\\jackson-core-2.12.7.jar"
+                        },
+                        {
+                            "name": "jackson-core",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\core\\jackson-core\\2.12.7\\jackson-core-2.12.7-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.eclipse.jetty.websocket",
+                    "name": "websocket-client",
+                    "version": "9.4.51.v20230217",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "websocket-client",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\websocket\\websocket-client\\9.4.51.v20230217\\websocket-client-9.4.51.v20230217.jar"
+                        },
+                        {
+                            "name": "websocket-client",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\websocket\\websocket-client\\9.4.51.v20230217\\websocket-client-9.4.51.v20230217-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.hadoop",
+                    "name": "hadoop-yarn-api",
+                    "version": "3.3.6",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "hadoop-yarn-api",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-yarn-api\\3.3.6\\hadoop-yarn-api-3.3.6.jar"
+                        },
+                        {
+                            "name": "hadoop-yarn-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\hadoop\\hadoop-yarn-api\\3.3.6\\hadoop-yarn-api-3.3.6-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.jline",
+                    "name": "jline",
+                    "version": "3.9.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jline",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\jline\\jline\\3.9.0\\jline-3.9.0.jar"
+                        },
+                        {
+                            "name": "jline",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\jline\\jline\\3.9.0\\jline-3.9.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "javax.xml.bind",
+                    "name": "jaxb-api",
+                    "version": "2.2.11",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jaxb-api",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\xml\\bind\\jaxb-api\\2.2.11\\jaxb-api-2.2.11.jar"
+                        },
+                        {
+                            "name": "jaxb-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\xml\\bind\\jaxb-api\\2.2.11\\jaxb-api-2.2.11-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.sun.jersey",
+                    "name": "jersey-client",
+                    "version": "1.19.4",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jersey-client",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\jersey-client\\1.19.4\\jersey-client-1.19.4.jar"
+                        },
+                        {
+                            "name": "jersey-client",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\jersey-client\\1.19.4\\jersey-client-1.19.4-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.inject",
+                    "name": "guice",
+                    "version": "4.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "guice",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\inject\\guice\\4.0\\guice-4.0.jar"
+                        },
+                        {
+                            "name": "guice",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\inject\\guice\\4.0\\guice-4.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.sun.jersey.contribs",
+                    "name": "jersey-guice",
+                    "version": "1.19.4",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jersey-guice",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\contribs\\jersey-guice\\1.19.4\\jersey-guice-1.19.4.jar"
+                        },
+                        {
+                            "name": "jersey-guice",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\sun\\jersey\\contribs\\jersey-guice\\1.19.4\\jersey-guice-1.19.4-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.fasterxml.jackson.module",
+                    "name": "jackson-module-jaxb-annotations",
+                    "version": "2.12.7",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jackson-module-jaxb-annotations",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\module\\jackson-module-jaxb-annotations\\2.12.7\\jackson-module-jaxb-annotations-2.12.7.jar"
+                        },
+                        {
+                            "name": "jackson-module-jaxb-annotations",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\module\\jackson-module-jaxb-annotations\\2.12.7\\jackson-module-jaxb-annotations-2.12.7-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.fasterxml.jackson.jaxrs",
+                    "name": "jackson-jaxrs-json-provider",
+                    "version": "2.12.7",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jackson-jaxrs-json-provider",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\jaxrs\\jackson-jaxrs-json-provider\\2.12.7\\jackson-jaxrs-json-provider-2.12.7.jar"
+                        },
+                        {
+                            "name": "jackson-jaxrs-json-provider",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\jaxrs\\jackson-jaxrs-json-provider\\2.12.7\\jackson-jaxrs-json-provider-2.12.7-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.squareup.okhttp3",
+                    "name": "okhttp",
+                    "version": "4.9.3",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "okhttp",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\squareup\\okhttp3\\okhttp\\4.9.3\\okhttp-4.9.3.jar"
+                        },
+                        {
+                            "name": "okhttp",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\squareup\\okhttp3\\okhttp\\4.9.3\\okhttp-4.9.3-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.jetbrains.kotlin",
+                    "name": "kotlin-stdlib",
+                    "version": "1.4.10",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kotlin-stdlib",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\jetbrains\\kotlin\\kotlin-stdlib\\1.4.10\\kotlin-stdlib-1.4.10.jar"
+                        },
+                        {
+                            "name": "kotlin-stdlib",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\jetbrains\\kotlin\\kotlin-stdlib\\1.4.10\\kotlin-stdlib-1.4.10-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.jetbrains.kotlin",
+                    "name": "kotlin-stdlib-common",
+                    "version": "1.4.10",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kotlin-stdlib-common",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\jetbrains\\kotlin\\kotlin-stdlib-common\\1.4.10\\kotlin-stdlib-common-1.4.10.jar"
+                        },
+                        {
+                            "name": "kotlin-stdlib-common",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\jetbrains\\kotlin\\kotlin-stdlib-common\\1.4.10\\kotlin-stdlib-common-1.4.10-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.github.stephenc.jcip",
+                    "name": "jcip-annotations",
+                    "version": "1.0-1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jcip-annotations",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\github\\stephenc\\jcip\\jcip-annotations\\1.0-1\\jcip-annotations-1.0-1.jar"
+                        },
+                        {
+                            "name": "jcip-annotations",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\github\\stephenc\\jcip\\jcip-annotations\\1.0-1\\jcip-annotations-1.0-1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerb-client",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerb-client",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-client\\1.0.1\\kerb-client-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerb-client",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-client\\1.0.1\\kerb-client-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerb-admin",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerb-admin",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-admin\\1.0.1\\kerb-admin-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerb-admin",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-admin\\1.0.1\\kerb-admin-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerby-asn1",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerby-asn1",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-asn1\\1.0.1\\kerby-asn1-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerby-asn1",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-asn1\\1.0.1\\kerby-asn1-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerby-util",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerby-util",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-util\\1.0.1\\kerby-util-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerby-util",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-util\\1.0.1\\kerby-util-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.eclipse.jetty",
+                    "name": "jetty-client",
+                    "version": "9.4.51.v20230217",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jetty-client",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-client\\9.4.51.v20230217\\jetty-client-9.4.51.v20230217.jar"
+                        },
+                        {
+                            "name": "jetty-client",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\jetty-client\\9.4.51.v20230217\\jetty-client-9.4.51.v20230217-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.eclipse.jetty.websocket",
+                    "name": "websocket-common",
+                    "version": "9.4.51.v20230217",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "websocket-common",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\websocket\\websocket-common\\9.4.51.v20230217\\websocket-common-9.4.51.v20230217.jar"
+                        },
+                        {
+                            "name": "websocket-common",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\websocket\\websocket-common\\9.4.51.v20230217\\websocket-common-9.4.51.v20230217-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "javax.inject",
+                    "name": "javax.inject",
+                    "version": "1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "javax.inject",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\inject\\javax.inject\\1\\javax.inject-1.jar"
+                        },
+                        {
+                            "name": "javax.inject",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\javax\\inject\\javax.inject\\1\\javax.inject-1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "aopalliance",
+                    "name": "aopalliance",
+                    "version": "1.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "aopalliance",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\aopalliance\\aopalliance\\1.0\\aopalliance-1.0.jar"
+                        },
+                        {
+                            "name": "aopalliance",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\aopalliance\\aopalliance\\1.0\\aopalliance-1.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "jakarta.xml.bind",
+                    "name": "jakarta.xml.bind-api",
+                    "version": "2.3.2",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jakarta.xml.bind-api",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\jakarta\\xml\\bind\\jakarta.xml.bind-api\\2.3.2\\jakarta.xml.bind-api-2.3.2.jar"
+                        },
+                        {
+                            "name": "jakarta.xml.bind-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\jakarta\\xml\\bind\\jakarta.xml.bind-api\\2.3.2\\jakarta.xml.bind-api-2.3.2-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.fasterxml.jackson.jaxrs",
+                    "name": "jackson-jaxrs-base",
+                    "version": "2.12.7",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "jackson-jaxrs-base",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\jaxrs\\jackson-jaxrs-base\\2.12.7\\jackson-jaxrs-base-2.12.7.jar"
+                        },
+                        {
+                            "name": "jackson-jaxrs-base",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\fasterxml\\jackson\\jaxrs\\jackson-jaxrs-base\\2.12.7\\jackson-jaxrs-base-2.12.7-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.squareup.okio",
+                    "name": "okio",
+                    "version": "2.8.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "okio",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\squareup\\okio\\okio\\2.8.0\\okio-2.8.0.jar"
+                        },
+                        {
+                            "name": "okio",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\squareup\\okio\\okio\\2.8.0\\okio-2.8.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerby-config",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerby-config",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-config\\1.0.1\\kerby-config-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerby-config",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-config\\1.0.1\\kerby-config-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerb-common",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerb-common",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-common\\1.0.1\\kerb-common-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerb-common",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-common\\1.0.1\\kerb-common-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerb-util",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerb-util",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-util\\1.0.1\\kerb-util-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerb-util",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-util\\1.0.1\\kerb-util-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "token-provider",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "token-provider",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\token-provider\\1.0.1\\token-provider-1.0.1.jar"
+                        },
+                        {
+                            "name": "token-provider",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\token-provider\\1.0.1\\token-provider-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerb-server",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerb-server",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-server\\1.0.1\\kerb-server-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerb-server",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-server\\1.0.1\\kerb-server-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerby-xdr",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerby-xdr",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-xdr\\1.0.1\\kerby-xdr-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerby-xdr",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerby-xdr\\1.0.1\\kerby-xdr-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.eclipse.jetty.websocket",
+                    "name": "websocket-api",
+                    "version": "9.4.51.v20230217",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "websocket-api",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\websocket\\websocket-api\\9.4.51.v20230217\\websocket-api-9.4.51.v20230217.jar"
+                        },
+                        {
+                            "name": "websocket-api",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\eclipse\\jetty\\websocket\\websocket-api\\9.4.51.v20230217\\websocket-api-9.4.51.v20230217-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "com.google.errorprone",
+                    "name": "error_prone_annotations",
+                    "version": "2.2.0",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "error_prone_annotations",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\errorprone\\error_prone_annotations\\2.2.0\\error_prone_annotations-2.2.0.jar"
+                        },
+                        {
+                            "name": "error_prone_annotations",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\com\\google\\errorprone\\error_prone_annotations\\2.2.0\\error_prone_annotations-2.2.0-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerb-crypto",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerb-crypto",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-crypto\\1.0.1\\kerb-crypto-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerb-crypto",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-crypto\\1.0.1\\kerb-crypto-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.apache.kerby",
+                    "name": "kerb-identity",
+                    "version": "1.0.1",
+                    "configurations": "default",
+                    "artifacts": [
+                        {
+                            "name": "kerb-identity",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-identity\\1.0.1\\kerb-identity-1.0.1.jar"
+                        },
+                        {
+                            "name": "kerb-identity",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\apache\\kerby\\kerb-identity\\1.0.1\\kerb-identity-1.0.1-sources.jar"
+                        }
+                    ]
+                },
+                {
+                    "organization": "org.scala-lang",
+                    "name": "scala-library",
+                    "version": "2.13.16",
+                    "configurations": "optional",
+                    "artifacts": [
+                        {
+                            "name": "scala-library",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala-library\\2.13.16\\scala-library-2.13.16.jar"
+                        },
+                        {
+                            "name": "scala-library",
+                            "classifier": "sources",
+                            "path": "C:\\Users\\Admin\\AppData\\Local\\Coursier\\Cache\\v1\\https\\repo1.maven.org\\maven2\\org\\scala-lang\\scala-library\\2.13.16\\scala-library-2.13.16-sources.jar"
+                        }
+                    ]
+                }
+            ]
+        },
+        "tags": [
+            "test"
+        ]
+    }
+}
